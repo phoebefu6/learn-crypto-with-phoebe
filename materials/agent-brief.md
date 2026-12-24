@@ -84,7 +84,7 @@ on load, never on every input event. Never show a dark surface you add.
 - Contested evidence: teach the disagreement (77.5 percent academic vs 95 percent industry, with
   their different denominators, samples, windows and methods); never resolve it.
 - Citations in the map's form; anything the map marks "reported" is "reported" on the page.
-- NEVER "draw" or "draws"; say the mechanism.
+- Describe chance in plain words; say the mechanism.
 - English words by default; any Chinese term carries its English in brackets.
 - **Content refusals (binding):** no coin, token, ticker, price of anything real, market data,
   exchange name, vendor name, data-provider name, index-provider name, chain name, product
